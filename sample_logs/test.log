@@ -1,0 +1,6 @@
+2026-08-29T01:00:00Z WARN login_failed user=bob ip=192.0.2.10
+2026-08-29T01:00:10Z WARN login_failed user=alice ip=192.0.2.10
+2026-08-29T01:00:20Z WARN login_failed user=admin ip=192.0.2.10
+2026-08-29T01:00:30Z WARN login_failed user=bob ip=192.0.2.10
+2026-08-29T01:00:40Z WARN login_failed user=alice ip=192.0.2.10
+2026-08-29T01:00:50Z INFO login_success user=admin ip=192.0.2.10
